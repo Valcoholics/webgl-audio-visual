@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL Audio Visual</title>
+  </head>
+  <body class="preload">
+    <div class="canvas"></div>
+    
+    <div class="content" data-template="home"></div>
+    
+    <div class="player">
+      <div class="player__title">
+        <div class="player__title__track">Loading...</div>
+      </div>
+      <div class="player__controls">
+        <button class="player__button player__button--paused"></button>
+        <button class="player__button__next"></button>
+      </div>
+      <div class="player__progress">
+        <div class="player__progress__length"></div>
+      </div>
+      <button class="player__fullscreen"></button>
+    </div>
+
+    <nav class="navigation">
+      <button class="navigation__button"></button>
+      <button class="navigation__toggle"></button>
+      <div class="navigation__list">
+        <a href="#" class="navigation__list__link">Home</a>
+      </div>
+    </nav>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
